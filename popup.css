@@ -102,6 +102,27 @@ border-radius: 40px 0px 0px 40px;;
     background-color: rgb(132, 0, 255);
     cursor: pointer;
 }
-.game1{
-    background-color: aliceblue;
+.game1{ height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 620px;
+    left: 1000px;
+    background-color: rgb(214, 167, 214);
+   border: 5px outset #1C6EA4;
+border-radius: 40px;
+}
+.game1:hover{
+    background-color: rgb(132, 0, 255);
+    cursor: pointer;
+}
+#game1{
+    height: 100px;
+    width: 100px;
+}
+.text_1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    position: absolute;
+    top: 620px;
+    left: 1150px;
 }
