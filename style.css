@@ -1,0 +1,174 @@
+.navi1{
+    background: #0dde30;
+background: linear-gradient(90deg, rgba(13, 222, 48, 1) 31%, rgba(11, 217, 121, 1) 92%);
+  /* display: flex; */
+    position: sticky;
+    top: 0;
+    height: 50px;
+    width: 100%;
+}
+.mains1{
+   background: #30ff41;
+background: linear-gradient(90deg, rgba(48, 255, 65, 1) 39%, rgba(0, 222, 122, 1) 92%);
+ display: flex;
+    position:static;
+    height: 700px;
+    width: 100%;
+    
+}
+#menus{
+    position: sticky;
+    top: 0;
+    display: inline;
+    color: rgb(255, 211, 211);
+    font-size: 30px;
+    font-family:cursive;
+    margin: 20px;
+    
+}
+a{
+    text-decoration: none;
+}
+#menus:hover{
+    background: #40ff46;
+background: linear-gradient(90deg, rgba(64, 255, 70, 1) 0%, rgba(77, 190, 255, 1) 99%, rgba(0, 255, 34, 1) 100%);
+  border-radius: 20px;   
+}
+.footer_1{
+    position:absolute;
+    height: 200px;
+    width: 98.9%;
+   background: #b3ffbd;
+background: linear-gradient(90deg, rgba(179, 255, 189, 1) 39%, rgba(0, 222, 122, 1) 92%);
+}
+
+#searchbox{
+    height: 25px;
+    width: 100px;
+    background-color: rgb(142, 242, 255);
+    position:fixed;
+    top: 20px;
+    right: 100px;
+
+}
+#s_icon img{
+    height: 27px;
+    width: 27px;
+    position: fixed;
+    top: 20px;
+    right: 73px;
+
+}
+#s_icon{
+    height: 25px;
+    width: 25px;
+    position: fixed;
+    top: 20px;
+    right: 73px;
+}
+.serch:hover{
+   
+   /* background-color: #de0dc2; */
+    background-image: url('serch\ active.png');
+    background-size: cover;
+    height: 27px;
+    width: 27px;
+}
+
+.serch:active{
+    background-image: url('serch active.png');
+    background-size: cover;
+    height: 27px;
+    width: 27px;
+
+}
+#end{
+    font-size: 30px;
+    position: relative;
+    top: 0;
+    left: 50px;
+    font-family: cursive;
+    text-decoration: underline;
+    color: blueviolet;
+}
+.contact1{
+    display: inline-flex;
+    /* background-color: aliceblue; */
+    /* justify-content: center; */
+    position: absolute;
+    text-align: center;
+    top: 0;
+    left: 500px;
+    font-size: 20px;
+}
+#con_1{
+    margin: 50px;
+    padding: 25px;
+}
+#con_2{
+    margin: 50px;
+    padding: 25px;
+}
+#con_3{
+    margin: 50px;
+    padding: 25px;
+}
+#name1{
+    position:absolute;
+    
+    right: 20px;
+    bottom: 10px;
+}
+
+#email_1{
+    display: flex;
+    position: absolute;
+    bottom: 50px;
+    right: 710px;
+
+
+}
+#phone{
+    display: flex;
+    position: absolute;
+    right: 515px;
+    bottom: 50px;
+
+}
+#linked{
+    display: flex;
+    position: absolute;
+    right: 330px;
+    bottom: 50px;
+
+}
+#git{
+    display: flex;
+    position: absolute;
+    right: 270px;
+    bottom: 50px;
+}
+.summ{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 300;
+}
+.pic{
+    margin-top: 100px;
+    margin-left: 50px;
+}
+.summ{
+    margin-top: 100px;
+    position: absolute;
+    top: 150px;
+    left: 400px;
+    margin-left: 50px;
+}
+.hey{
+    position: absolute;
+    top: 100px;
+    left: 400px;
+    font-family:cursive;
+    color: rgb(94, 8, 175);
+    font-weight: 600;
+    font-size: 100px;
+}
