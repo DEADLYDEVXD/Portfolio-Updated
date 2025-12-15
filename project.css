@@ -1,0 +1,135 @@
+.cloud_design{
+    border-radius: 50%;
+    height: 600px;
+    width: 900px;
+   background: #96fff5;
+background: linear-gradient(90deg, rgba(150, 255, 245, 1) 0%, rgba(0, 166, 127, 1) 100%);
+    position: absolute;
+    top: -300px;
+    left: 100px;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+body{
+    background-color: rgb(155, 206, 252);
+}
+.cloud_design1{
+     border-radius: 50%;
+    height: 600px;
+    width: 900px;
+    background: #96fff5;
+background: linear-gradient(90deg, rgba(150, 255, 245, 1) 0%, rgba(0, 166, 127, 1) 100%);
+    position: absolute;
+    top: -150px;
+    left: -150px;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.cloud_design2{
+     border-radius: 50%;
+    height: 400px;
+    width: 400px;
+    background: #96fff5;
+background: linear-gradient(90deg, rgba(150, 255, 245, 1) 0%, rgba(0, 166, 127, 1) 100%);
+    position: absolute;
+    top: 100px;
+    left: -200px;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.cloud_design:hover{
+
+    box-shadow: rgba(193, 162, 252, 0.17) 0px -23px 25px 0px inset, rgba(193, 162, 252, 0.15) 0px -36px 30px 0px inset, rgba(193, 162, 252, 0.1) 0px -79px 40px 0px inset, rgba(193, 162, 252, 0.06) 0px 2px 1px, rgba(193, 162, 252, 0.09) 0px 4px 2px, rgba(193, 162, 252, 0.09) 0px 8px 4px, rgba(193, 162, 252, 0.09) 0px 16px 8px, rgba(193, 162, 252, 0.09) 0px 32px 16px;
+}
+.cloud_design1:hover{
+    box-shadow: rgba(193, 162, 252, 0.17) 0px -23px 25px 0px inset, rgba(193, 162, 252, 0.15) 0px -36px 30px 0px inset, rgba(193, 162, 252, 0.1) 0px -79px 40px 0px inset, rgba(193, 162, 252, 0.06) 0px 2px 1px, rgba(193, 162, 252, 0.09) 0px 4px 2px, rgba(193, 162, 252, 0.09) 0px 8px 4px, rgba(193, 162, 252, 0.09) 0px 16px 8px, rgba(193, 162, 252, 0.09) 0px 32px 16px;
+}
+.cloud_design2:hover{
+    box-shadow: rgba(193, 162, 252, 0.17) 0px -23px 25px 0px inset, rgba(193, 162, 252, 0.15) 0px -36px 30px 0px inset, rgba(193, 162, 252, 0.1) 0px -79px 40px 0px inset, rgba(193, 162, 252, 0.06) 0px 2px 1px, rgba(193, 162, 252, 0.09) 0px 4px 2px, rgba(193, 162, 252, 0.09) 0px 8px 4px, rgba(193, 162, 252, 0.09) 0px 16px 8px, rgba(193, 162, 252, 0.09) 0px 32px 16px;
+}
+#main_header{
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+    position: absolute;
+    top: 300px;
+    left: 700px;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#main_header{
+    color: #FFFFFF;
+ background: #d1f3ff;
+text-shadow: 0 1px 0 #CCCCCC, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9, 0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3), 0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2), 0 20px 20px rgba(0,0,0,.15);
+color: #FFFFFF;
+background: #74daff;
+}
+.sec_1{
+    position: absolute;
+    top: 650px;
+    height: 50px;
+    width: 1340px;
+    color: #FFFFFF;
+ background: #d1f3ff;
+    box-shadow: 0 1px 0 #CCCCCC, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9, 0 5px 0 #aaa, 0 6px 1px rgba(0,0,0,.1), 0 0 5px rgba(0,0,0,.1), 0 1px 3px rgba(0,0,0,.3), 0 3px 5px rgba(0,0,0,.2), 0 5px 10px rgba(0,0,0,.25), 0 10px 10px rgba(0,0,0,.2), 0 20px 20px rgba(0,0,0,.15);
+    color: #FFFFFF;
+    background: #74daff;
+    
+    
+}
+.sec_2{
+    position: absolute;
+    top: 700px;
+    /* background-color: #74daff; */
+    height: 500px;
+    width: 1000px;
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#heading2{
+    position: absolute;
+    top: 20px;
+    left: 570px;
+    font-size: 30px;
+    color: rgb(21, 58, 56);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.c_1{
+    position: relative;
+    top: 10px;
+    left: -60px;
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    background-color: rgb(140, 255, 165);
+}
+#pyy img:hover{
+    background-color: rgb(41, 255, 112);
+}
+#pyy{
+    display: inline-flex;
+     font-size: 20px;
+    color: rgb(19, 63, 28);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.CSSS{
+    margin-left: 200px;
+    display: inline-flex;
+     font-size: 20px;
+    color: rgb(19, 63, 28);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.CSSS:hover{
+    
+    background-color: rgb(41, 255, 112);
+
+}
+.JS{
+     display: inline-flex;
+     font-size: 20px;
+    color: rgb(19, 63, 28);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.JS:hover{
+    
+    background-color: rgb(242, 255, 54);
+
+}

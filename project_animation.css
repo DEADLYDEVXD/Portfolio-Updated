@@ -1,0 +1,26 @@
+@keyframes Slide{
+    0%{
+        transform: translateX(0px);
+    }
+    10%{
+        transform: translateX(100px);
+    }
+    40%{
+        transform: translateX(200px);
+    }
+    50%{
+        transform: translateX(300px);
+    }
+    75%{
+        transform: translateX(200px);
+    }
+    90%{
+        transform: translateX(100px);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+/* .CSSS{ 
+    animation: Slide 3s ease-in infinite;
+} */
